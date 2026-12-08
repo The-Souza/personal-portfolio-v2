@@ -14,6 +14,6 @@ export const STACK_CATEGORIES: StackCategory[] = [
     key: "backend",
     tags: ["Server Actions", "Node.js", "Express", "APIs REST", "JWT", "Prisma", "PostgreSQL", "Supabase", "C#", "ASP.NET", "EF Core", "SQL Server", "DB2"],
   },
-  { key: "automation", tags: ["Python", "CustomTkinter", "OpenCV", "Tesseract OCR", "Pandas", "openpyxl", "PyInstaller"] },
+  { key: "automation", tags: ["Python", "CustomTkinter", "OpenCV", "Tesseract OCR", "Pandas", "openpyxl", "pytest", "PyInstaller"] },
   { key: "delivery", tags: ["Vitest", "React Testing Library", "MSW", "GitHub Actions", "Git Flow", "Vercel", "Azure DevOps", "pnpm"] },
 ];

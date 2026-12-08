@@ -6,9 +6,14 @@ export function hasEntered(top: number, viewportHeight: number, startRatio: numb
   return top < viewportHeight * startRatio;
 }
 
-/** Whole numbers count up from 0; anything else (like `v1.5.1`) scrambles instead. */
+/**
+ * Whole numbers count up from 0, with or without a thousands separator (`1.709`, `1,709`);
+ * anything else (like `v1.5.1`) scrambles instead.
+ */
 export function parseCount(value: string) {
-  return /^\d+$/.test(value) ? Number(value) : null;
+  return /^\d{1,3}(?:([.,])\d{3}(?:\1\d{3})*)?$/.test(value) || /^\d+$/.test(value)
+    ? Number(value.replace(/[.,]/g, ""))
+    : null;
 }
 
 /** The rail marker follows the thread and turns 450° over the whole column (brief, act 02). */
