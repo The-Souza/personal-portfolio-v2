@@ -145,12 +145,13 @@
       "nfe": {
         "category": "desktop automation",
         "title": "NF-e / CT-e Lookup",
-        "description": "The team looked up invoices one by one and downloaded, renamed and sent every proof-of-delivery photo by hand. Now it's batch lookup, Excel export, OCR of the invoice number and batch upload through the API, shipped as an .exe.",
-        "result": "Sending the photos went from hours to minutes; the team only reviews the exceptions.",
+        "description": "The team looked up invoices one by one and sent the proof-of-delivery photos by hand, one delivery day at a time. In 2.0, the lookup searches invoices (NF-e) and freight bills (CT-e) in batches and shows which drivers still owe photos. On upload, the invoice number comes from the QR code on the slip (before, only from OCR) and the photo is straightened by the QR's angle. The review happens inside the app, and several delivery days go up at once.",
+        "result": "Sending the photos went from hours to minutes. 2.0 shipped with 1,709 tests, 85 PRs with code review and 11 test versions used day to day.",
         "terminal": [
-          { "prefix": ">", "text": "batch: 148 photos" },
-          { "prefix": ">", "text": "invoice no. ocr:", "status": "ok" },
-          { "prefix": ">", "text": "api upload: 148/148", "status": "ok" },
+          { "prefix": ">", "text": "batch: 148 photos, 3 delivery days" },
+          { "prefix": ">", "text": "invoice no. via qr code:", "status": "ok" },
+          { "prefix": ">", "text": "duplicates: 2, sharpest flagged" },
+          { "prefix": ">", "text": "upload by date: 146/146", "status": "ok" },
           { "prefix": "//", "text": "only exceptions left to review" }
         ]
       },
