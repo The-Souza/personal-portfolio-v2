@@ -165,7 +165,7 @@
         "category": "company website",
         "title": "The Souza Tech",
         "description": "The site takes quote requests, sends whoever submits one to a thank-you page and is ready for local searches (local SEO with structured data). Visits are only measured with the visitor's consent (GA4). 70+ tests and versioned releases with Git Flow.",
-        "result": "Currently at v1.5.1."
+        "result": "Currently at v1.6.0."
       },
       "souzaTransportes": {
         "category": "corporate website",
