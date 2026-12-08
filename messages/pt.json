@@ -164,7 +164,7 @@
         "category": "site da empresa",
         "title": "The Souza Tech",
         "description": "O site recebe os pedidos de orçamento, leva quem enviou para uma página de agradecimento e está preparado para as buscas da região (SEO local com dados estruturados). As visitas só são medidas com o consentimento do visitante (GA4). Mais de 70 testes e releases versionadas com Git Flow.",
-        "result": "Hoje na v1.5.1."
+        "result": "Hoje na v1.6.0."
       },
       "souzaTransportes": {
         "category": "site institucional",
