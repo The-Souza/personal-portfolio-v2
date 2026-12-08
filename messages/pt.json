@@ -110,7 +110,7 @@
       }
     ],
     "stats": [
-      { "value": "723", "label": "testes", "note": "no BillWise, com TDD" },
+      { "value": "1.709", "label": "testes", "note": "no Consulta NF-e / CT-e, com TDD" },
       {
         "value": "150",
         "label": "fotos por dia",

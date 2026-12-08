@@ -110,7 +110,7 @@
       }
     ],
     "stats": [
-      { "value": "723", "label": "tests", "note": "in BillWise, with TDD" },
+      { "value": "1,709", "label": "tests", "note": "in the NF-e / CT-e Lookup, with TDD" },
       {
         "value": "150",
         "label": "photos a day",
