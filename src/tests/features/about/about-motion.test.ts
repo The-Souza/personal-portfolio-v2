@@ -19,9 +19,18 @@ describe("parseCount", () => {
     expect(parseCount("150")).toBe(150);
   });
 
+  it("lê inteiros com separador de milhar em português e em inglês", () => {
+    expect(parseCount("1.709")).toBe(1709);
+    expect(parseCount("1,709")).toBe(1709);
+    expect(parseCount("12.345.678")).toBe(12345678);
+  });
+
   it("não conta valores que não são inteiros", () => {
     expect(parseCount("v1.5.1")).toBeNull();
     expect(parseCount("1.5")).toBeNull();
+    expect(parseCount("1.70")).toBeNull();
+    expect(parseCount("1,7090")).toBeNull();
+    expect(parseCount(".709")).toBeNull();
     expect(parseCount("")).toBeNull();
   });
 });

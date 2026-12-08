@@ -1,5 +1,6 @@
 "use client";
 
+import { useLocale } from "next-intl";
 import { type ReactNode, useRef } from "react";
 import { hasEntered, markerFrame, parseCount } from "@/features/about/about-motion";
 import { MEDIA } from "@/lib/motion/breakpoints";
@@ -14,6 +15,7 @@ import { type SplitResult, scramble, splitChars, splitWords } from "@/lib/motion
  */
 export function AboutStage({ children }: { children: ReactNode }) {
   const rootRef = useRef<HTMLDivElement>(null);
+  const locale = useLocale();
 
   useGSAP(
     () => {
@@ -111,6 +113,7 @@ export function AboutStage({ children }: { children: ReactNode }) {
       const stats = one("stats");
       if (stats && !skip("about-stats", stats, 0.8)) {
         const values = [...stats.querySelectorAll<HTMLElement>("[data-stat-value]")];
+        const format = new Intl.NumberFormat(locale);
         ScrollTrigger.create({
           trigger: stats,
           start: "top 80%",
@@ -131,7 +134,7 @@ export function AboutStage({ children }: { children: ReactNode }) {
                 delay: i * 0.12,
                 ease: "power2.out",
                 onUpdate: () => {
-                  value.textContent = String(Math.round(counter.n));
+                  value.textContent = format.format(Math.round(counter.n));
                 },
               });
             });

@@ -110,7 +110,7 @@
       }
     ],
     "stats": [
-      { "value": "723", "label": "testes", "note": "no BillWise, com TDD" },
+      { "value": "1.709", "label": "testes", "note": "no Consulta NF-e / CT-e, com TDD" },
       {
         "value": "150",
         "label": "fotos por dia",
@@ -145,12 +145,13 @@
       "nfe": {
         "category": "automação desktop",
         "title": "Consulta NF-e / CT-e",
-        "description": "A equipe consultava nota por nota e baixava, renomeava e enviava cada foto de comprovante. Agora é consulta em lote, exportação para Excel, OCR do número da nota e envio em lote pela API, distribuído como .exe.",
-        "result": "O envio das fotos passou de horas para minutos; a equipe só revisa as exceções.",
+        "description": "A equipe consultava nota por nota e enviava as fotos dos canhotos à mão, um dia de entrega por vez. Na 2.0, a consulta busca NF-es e CT-es em lote e mostra de quais motoristas cobrar as fotos que faltam. No upload, o número da nota vem do QR code do canhoto (antes vinha só do OCR) e a foto é endireitada pelo ângulo do QR. A conferência acontece dentro do app, e vários dias de entrega sobem de uma vez.",
+        "result": "O envio das fotos passou de horas para minutos. A 2.0 saiu com 1.709 testes, 85 PRs com code review e 11 versões de teste usadas no dia a dia.",
         "terminal": [
-          { "prefix": ">", "text": "lote: 148 fotos" },
-          { "prefix": ">", "text": "ocr nº da nota:", "status": "ok" },
-          { "prefix": ">", "text": "envio api: 148/148", "status": "ok" },
+          { "prefix": ">", "text": "lote: 148 fotos, 3 dias de entrega" },
+          { "prefix": ">", "text": "nº da nota via qr code:", "status": "ok" },
+          { "prefix": ">", "text": "duplicatas: 2, mais nítida indicada" },
+          { "prefix": ">", "text": "envio por data: 146/146", "status": "ok" },
           { "prefix": "//", "text": "só as exceções pra revisar" }
         ]
       },

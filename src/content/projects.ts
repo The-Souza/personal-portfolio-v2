@@ -29,19 +29,19 @@ export const PROJECTS: Project[] = [
   {
     key: "nfe",
     seed: 11,
-    image: { src: "/images/projects/consulta-nfe-cte.png", width: 1919, height: 1049 },
+    image: { src: "/images/projects/consulta-nfe-cte.png", width: 1475, height: 950 },
     address: "consulta-nfe-cte.exe",
+    privateRepo: true,
     tags: [
       "Python",
       "CustomTkinter",
       "OpenCV",
       "Tesseract OCR",
-      "Pandas",
+      "Supabase",
+      "pytest",
       "PyInstaller",
     ],
-    links: [
-      { label: "repo", href: "https://github.com/The-Souza/consulta-nfe-cte" },
-    ],
+    links: [],
   },
   {
     key: "billwise",
