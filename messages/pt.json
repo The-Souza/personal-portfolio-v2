@@ -110,7 +110,7 @@
       }
     ],
     "stats": [
-      { "value": "1.709", "label": "testes", "note": "no Consulta NF-e / CT-e, com TDD" },
+      { "value": "2.043", "label": "testes", "note": "no Consulta NF-e / CT-e, com TDD" },
       {
         "value": "150",
         "label": "fotos por dia",
@@ -146,7 +146,7 @@
         "category": "automação desktop",
         "title": "Consulta NF-e / CT-e",
         "description": "A equipe consultava nota por nota e enviava as fotos dos canhotos à mão, um dia de entrega por vez. Na 2.0, a consulta busca NF-es e CT-es em lote e mostra de quais motoristas cobrar as fotos que faltam. No upload, o número da nota vem do QR code do canhoto (antes vinha só do OCR) e a foto é endireitada pelo ângulo do QR. A conferência acontece dentro do app, e vários dias de entrega sobem de uma vez.",
-        "result": "O envio das fotos passou de horas para minutos. A 2.0 saiu com 1.709 testes, 85 PRs com code review e 11 versões de teste usadas no dia a dia.",
+        "result": "O envio das fotos passou de horas para minutos. A 2.0 saiu com 1.709 testes, 85 PRs com code review e 11 versões de teste usadas no dia a dia. A 2.0.1 somou licença por cliente e atualização pelo próprio app, chegando a 2.043 testes, com mais 35 PRs e 3 betas.",
         "terminal": [
           { "prefix": ">", "text": "lote: 148 fotos, 3 dias de entrega" },
           { "prefix": ">", "text": "nº da nota via qr code:", "status": "ok" },
